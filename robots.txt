@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://risinuvfx.github.io/sitemap.xml
